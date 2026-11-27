@@ -166,8 +166,8 @@ sudo systemctl disable --now systemd-binfmt.service
 sudo systemctl disable --now apport.service
 sudo systemctl disable --now gnome-remote-desktop.service
 sudo systemctl disable --now ModemManager.service
-sudo systemctl disable --now bluetooth.service
 sudo systemctl disable --now switcheroo-control.service
+sudo systemctl disable --now bluetooth.service
 ```
 
 ## Add missing system packages
