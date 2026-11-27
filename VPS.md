@@ -3,7 +3,7 @@
 ## Remove password access on SSH
 
 ```sh
-sudo tee /etc/ssh/sshd_config.d/00-hardening.conf >/dev/null <<'EOF'
+sudo tee /etc/ssh/sshd_config.d/00-hardening.conf > /dev/null <<'EOF'
 PermitRootLogin no
 PasswordAuthentication no
 KbdInteractiveAuthentication no
@@ -36,5 +36,5 @@ sudo ufw limit OpenSSH comment "SSH"
 sudo ufw allow 1194/udp comment "OpenVPN"
 sudo ufw enable
 
-ufw deny out to ::/0 comment "Block IPv6 out"
+sudo ufw deny out to ::/0 comment "Block IPv6 out"
 ```
