@@ -14,6 +14,8 @@ sudo nano /etc/fstab
 ```sh
 # Docker
 sudo apt install docker.io docker-compose-v2 -y
+# or
+curl -fsSL https://get.docker.com | sh
 sudo usermod -aG docker $USER
 
 # VS Code
@@ -44,6 +46,20 @@ bash dotnet-install.sh --version latest --install-dir /usr/bin/dotnet
 # .NET 11
 sudo add-apt-repository ppa:dotnet/backports
 sudo apt install dotnet11
+
+echo 'DOTNET_CLI_TELEMETRY_OPTOUT=1' | sudo tee -a /etc/environment
+```
+
+## Node
+
+```sh
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
+
+# in lieu of restarting the shell
+\. "$HOME/.nvm/nvm.sh"
+
+# Download and install Node.js:
+nvm install 26
 ```
 
 ## Increase file watch limits
